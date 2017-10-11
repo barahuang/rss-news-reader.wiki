@@ -1,5 +1,3 @@
-## Audience Definition
-
 ### Assumptions
 > The main benefit of RSS is that instead of having to go out to each individual website and see if there is any new content, content comes to you in one centralized location.<sup>[[1]](http://www.business2community.com/blogging/a-few-simple-benefits-of-using-an-rss-feed-0144503#5hjJYF5VMhLPbOLv.97)</sup>
  
