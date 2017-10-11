@@ -1,10 +1,3 @@
- 
-
-
-### User Personas
-![persona](https://user-images.githubusercontent.com/26268868/31416188-5d138ba4-addc-11e7-8bdf-59197727e7f2.jpg)
-
-## Process Flow
 
 ### Design Philosophy
 
