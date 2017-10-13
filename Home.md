@@ -5,4 +5,4 @@
 - [Process Flows](https://github.com/barahuang/rss-news-reader/wiki/Process-Flows)
 - [Site Map](https://github.com/barahuang/rss-news-reader/wiki/Site-Map)
 - [Wireframe](https://github.com/barahuang/rss-news-reader/wiki/Wireframe)
-- UI Design
+- [UI Design](https://github.com/barahuang/rss-news-reader/wiki/UI-Design)
