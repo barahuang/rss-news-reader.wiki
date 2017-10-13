@@ -1,3 +1,4 @@
+
 ### Design Philosophy
 
 - Simplify the process
@@ -11,10 +12,14 @@
 - Clean and eye-catching UI 
  
  ------
+ 
+### Process Flow
 
 - Primary categories and primary functions
 
-  ![primary](https://user-images.githubusercontent.com/26268868/31424265-1d7ccf46-ae0e-11e7-9ffe-4da3721357f2.jpg)
+![primary](https://user-images.githubusercontent.com/26268868/31544743-26529258-afd1-11e7-9a54-0d5a2296d939.jpg)
+
+
 
 - Functions when users click on **Add Source**
 
@@ -22,15 +27,17 @@
 
 - Functions when users click on **Feed** or **Collections**
 
-  ![page detail](https://user-images.githubusercontent.com/26268868/31423188-fa02a6b8-ae07-11e7-94c1-6134705a1ed4.png)
+![page detail](https://user-images.githubusercontent.com/26268868/31544879-c6dd1cac-afd1-11e7-977d-832aed3fbfe9.jpg)
+
 
 - Functions when users click on **Share**
 
-  ![share](https://user-images.githubusercontent.com/26268868/31424284-32e247d0-ae0e-11e7-9d7a-7dbc1ce6cb78.jpg)
+![share](https://user-images.githubusercontent.com/26268868/31544781-5cd5e320-afd1-11e7-90f0-96a9335a307b.jpg)
+
 
 - Functions when users enter the **Feed** or **Collections**
 
-  ![feed reading](https://user-images.githubusercontent.com/26268868/31424371-aa4e1088-ae0e-11e7-8e53-cd4f5139b14d.jpg)
+![feed](https://user-images.githubusercontent.com/26268868/31544829-90d95206-afd1-11e7-976e-d813b29b9f7d.jpg)
 
 - Functions when users click on **Collect**
 
