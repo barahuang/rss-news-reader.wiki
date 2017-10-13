@@ -1,2 +1,2 @@
 
-![site map](https://user-images.githubusercontent.com/26268868/31428852-1d75ffbe-ae21-11e7-9a8b-b93d9823c332.jpg)
+![site map](https://user-images.githubusercontent.com/26268868/31545209-49f14d7e-afd3-11e7-88bb-89ca53847980.png)
