@@ -1,57 +1,31 @@
-
-### Fonts
-
-![typeface](https://user-images.githubusercontent.com/26268868/31544211-8d9e5f08-afce-11e7-824f-bb961693e961.jpg)
-
-
-### Icons
-
-![icon](https://user-images.githubusercontent.com/26268868/31544183-78e433bc-afce-11e7-8708-b194df67ef5b.jpg)
-
-
-### Tabs
-
-![tabs](https://user-images.githubusercontent.com/26268868/31544235-a52a1c5c-afce-11e7-9e41-3d5699328c5c.jpg)
-
--------
-## Mock-Ups
-
 ### Browser
 
-#### First/Feed Page
+#### News Page (First Page)
 
-![first page mock up](https://user-images.githubusercontent.com/26268868/31544262-c776894e-afce-11e7-8a41-0f79b47928ae.jpg)
+![esri feed](https://user-images.githubusercontent.com/26268868/31576283-4cd98612-b0ac-11e7-93f1-98fc6b2dad9a.jpg)
 
-#### Reading Page
 
-![article reading mock up](https://user-images.githubusercontent.com/26268868/31544319-101e549c-afcf-11e7-9599-bbc37ebfe330.jpg)
+#### Article Reading Page
 
-### First Time User
+![esri article reading](https://user-images.githubusercontent.com/26268868/31576288-66cdffee-b0ac-11e7-8509-1a4cf7b821ce.jpg)
 
-![first page empty mock up](https://user-images.githubusercontent.com/26268868/31544513-037b0ab8-afd0-11e7-8611-8824c5c9510d.jpg)
+### Pad
 
+#### News Page (First Page)
+
+![esri feed ipad](https://user-images.githubusercontent.com/26268868/31576360-5170dbf6-b0ae-11e7-98bd-592b7a87a7df.jpg)
+
+#### Article Reading Page
+![article reading ipad](https://user-images.githubusercontent.com/26268868/31576366-666b92c6-b0ae-11e7-8d82-5ca433c67646.jpg)
 
 
 ### Phone
 
-#### First/Feed Page
+#### News Page (First Page)
 
-![iphone feed mock up](https://user-images.githubusercontent.com/26268868/31544448-af437e62-afcf-11e7-96f9-84678be58259.jpg)
+![esri feed reading](https://user-images.githubusercontent.com/26268868/31576291-8210130a-b0ac-11e7-8281-b5928679ecf5.jpg)
 
-
-#### Navigation
-
-![iphone navigation 1 mock up](https://user-images.githubusercontent.com/26268868/31544452-b37e777a-afcf-11e7-80cc-902209d1dfae.jpg)
-
-
-#### Reading Page
-
-![iphone reading mock up](https://user-images.githubusercontent.com/26268868/31544455-b9b83716-afcf-11e7-824b-9e65277ff493.jpg)
-
-
-#### First Time User
-
-![iphone empy mock up](https://user-images.githubusercontent.com/26268868/31544460-bff93da0-afcf-11e7-95e6-1814461428e3.jpg)
-
+#### Article Reading Page
+![esri article reading mobile](https://user-images.githubusercontent.com/26268868/31576299-b7fb7086-b0ac-11e7-823e-b00b68092a92.jpg)
 
 
