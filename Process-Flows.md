@@ -6,8 +6,8 @@
 
 ### Key Features
 
+- Clear information display
 - Good reading experience
-- Easy to organize and share articles
 - Enable to search articles 
 - Clean and eye-catching UI 
  
