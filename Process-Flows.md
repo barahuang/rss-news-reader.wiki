@@ -6,9 +6,8 @@
 
 ### Key Features
 
-- Clear information display
-- Good reading experience
-- Enable to search articles 
+- Present information with clarity and beauty
+- Provide users good reading experience
 - Clean and eye-catching UI 
  
  ------
