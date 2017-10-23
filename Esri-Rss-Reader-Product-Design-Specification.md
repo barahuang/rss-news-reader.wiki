@@ -36,3 +36,15 @@ This project starts with competitor analysis, audience definition and user perso
 
 ![wireframe-02](https://user-images.githubusercontent.com/26268868/31871533-e8d22196-b769-11e7-9b20-bd33dd3ff752.png)
 
+-------
+## Product Implementation
+-------
+### Card
+1. - Problem: Some articles don't have any images. So when using article's image as card's background, the background of the card could be blank. 
+   - Solution: Create a color palette with some Add a random color overlay layer on the top of the image. The page looks good even there's no image presented. 
+![card implementation](https://user-images.githubusercontent.com/26268868/31872453-06065fc8-b771-11e7-9f70-518371369e5e.jpg)
+
+2. -Problem: Article's information such as title and tags are inside of a card, it covers the article's image. So Users don't have a chance to see the picture before they read the article.
+   -Solution: Use hover effect. When users hover over the card, they will see the image of this article. If the article doesn't have an image, a grey block will show up. 
+![card animation](https://user-images.githubusercontent.com/26268868/31872741-31ffd300-b773-11e7-9204-c38724fca677.gif)
+
