@@ -1,35 +1,35 @@
-# Objective
+# 🔸 Objective 🔸
 
 The task is to build a responsive RSS news reader web app. This news feed is tailored for Esri and geo news. 
 Newsfeed come from https://blogs.esri.com/esri/arcgis/feed
 
-# Research
+# 🔸 Research 🔸
 This project starts with competitor analysis, audience definition and user personas.
 - [Competitor Analysis](https://github.com/barahuang/rss-news-reader/wiki/Competitor-Analysis)
 - [Audience Definition](https://github.com/barahuang/rss-news-reader/wiki/Audience-Definition)
 - [User Personas](https://github.com/barahuang/rss-news-reader/wiki/User-Personas)
 
-# Design Philosophy
+# 🔸 Design Philosophy 🔸
 
 - Simplify the process
 - Help the users achieve their desired actions in the easiest and most unobstructed manner possible 
 
-# Key Features
+# 🔸 Key Features 🔸
 
 - Present information with clarity and beauty
 - Provide users good reading experience
 - Clean and eye-catching UI 
 
-# Process Flow
+# 🔸 Process Flow 🔸
 
 ![process flow](https://user-images.githubusercontent.com/26268868/31871089-b7062e08-b766-11e7-8452-5292cefcb790.png)
 
-# Wireframe
+# 🔸 Wireframe 🔸
 
 ![wireframe-01](https://user-images.githubusercontent.com/26268868/31874916-89848564-b780-11e7-8fe2-b1c1192cbb64.jpg)
 ![wireframe-02](https://user-images.githubusercontent.com/26268868/31874917-89d051ba-b780-11e7-8206-f16a7edfb4a5.jpg)
 
-# MockUps
+# 🔸 MockUps 🔸
 
 ### For Browser
 
@@ -46,7 +46,7 @@ This project starts with competitor analysis, audience definition and user perso
 
 -------
 
-# Client-Side Implementation 
+# 🔸 Client-Side Implementation 🔸
 
 ## Development Libraries
 1. React
@@ -110,7 +110,7 @@ An empty state page will show up when a user has never bookmarked a page.
   2. When the user loads the app again, compare the newly fetched feeds with `previousList`. The new feeds, if any, would be prepended to `previousList`.
 
 
-## Server-Side
+# 🔸 Server-side Implementation 🔸
 ### Development Libraries
 1. Cors
 2. Express
@@ -118,7 +118,7 @@ An empty state page will show up when a user has never bookmarked a page.
 4. Rss-parser
 5. Pm2
 
-### Server side implementation
+### Server-side Implementation
 Because there's a CORS issue, I created a Node.js server in order to fetch data. 
 1. Fetch data from RSS source
 2. Parse the data to JSON
