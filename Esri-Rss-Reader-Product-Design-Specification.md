@@ -5,7 +5,7 @@
 The task is to build a responsive RSS news reader web app. This news feed is tailored for Esri and geo news. 
 Newsfeed come from https://blogs.esri.com/esri/arcgis/feed
 
-###Research
+### Research
 This project starts with competitor analysis, audience definition and user personas.
 - [Competitor Analysis](https://github.com/barahuang/rss-news-reader/wiki/Competitor-Analysis)
 - [Audience Definition](https://github.com/barahuang/rss-news-reader/wiki/Audience-Definition)
