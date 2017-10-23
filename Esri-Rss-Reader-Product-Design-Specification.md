@@ -29,12 +29,8 @@ This project starts with competitor analysis, audience definition and user perso
 ### Wireframe
 
 #### Browser
-
-![wireframe-01](https://user-images.githubusercontent.com/26268868/31871529-e2b31a0e-b769-11e7-967f-c2ae743ccba1.jpg)
-
-### Article Reading Page
-
-![wireframe-02](https://user-images.githubusercontent.com/26268868/31871533-e8d22196-b769-11e7-9b20-bd33dd3ff752.png)
+![wireframe-01](https://user-images.githubusercontent.com/26268868/31874916-89848564-b780-11e7-8fe2-b1c1192cbb64.jpg)
+![wireframe-02](https://user-images.githubusercontent.com/26268868/31874917-89d051ba-b780-11e7-8206-f16a7edfb4a5.jpg)
 
 ### MockUps
 ![scnsbrowser](https://user-images.githubusercontent.com/26268868/31874158-a2de6272-b77c-11e7-8221-4a172fee1111.jpg)
@@ -47,6 +43,12 @@ This project starts with competitor analysis, audience definition and user perso
 -------
 
 ## Product Implementation
+
+## Development Libraries
+1. React
+2. React-router-dom
+3. Anime.js
+4. Timeago.js
 
 ### Card
 1. - Problem: Some articles don't have any images. So when using article's image as card's background, the background of the card could be blank. 
@@ -84,6 +86,7 @@ This project starts with competitor analysis, audience definition and user perso
 
 ## Empty State
 An empty state page will show up when a user has never bookmarked a page.
+![empty](https://user-images.githubusercontent.com/26268868/31874498-70c20de6-b77e-11e7-9b7f-7adba51bd276.jpg)
 
 ## Responsive Design
 5 major breakpoints are used to make the app responsive.
@@ -96,3 +99,19 @@ An empty state page will show up when a user has never bookmarked a page.
 | Desktop HD | (max-width: 1440px) and (min-width: 1025px) |
 | Desktop Super HD (4k/5k) | (min-width: 1441px)|
 
+## Server-Side
+### Development Libraries
+1. Cors
+2. Express
+3. Body-parser
+4. Rss-parser
+5. Pm2
+
+### Server side implementation
+Because there's a CORS issue, I created a Node.js server in order to fetch data. 
+1. Fetch data from RSS source
+2. Parse the data to JSON
+3. Response to client-side request with parsed JSON
+
+## Bugs
+Because this is a single page application with React Router, a 404 error may occur when a page is refreshed. 
