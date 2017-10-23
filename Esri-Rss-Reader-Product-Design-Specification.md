@@ -28,9 +28,7 @@ This project starts with competitor analysis, audience definition and user perso
 
 ### Wireframe
 
-## Wireframe
-
-## Browser
+#### Browser
 
 ![wireframe-01](https://user-images.githubusercontent.com/26268868/31871529-e2b31a0e-b769-11e7-967f-c2ae743ccba1.jpg)
 
