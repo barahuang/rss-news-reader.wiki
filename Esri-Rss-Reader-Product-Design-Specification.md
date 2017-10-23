@@ -124,4 +124,4 @@ Because there's a CORS issue, I created a Node.js server in order to fetch data.
 3. Response to client-side request with parsed JSON
 
 ## Bugs
-Because this is a single page application with React Router, a 404 error may occur when a page is refreshed. 
+Because this is a single page application with React Router, a 404 error may occur when a non-index page is refreshed. Potential solution: https://github.com/facebookincubator/create-react-app/blob/master/packages/react-scripts/template/README.md#serving-apps-with-client-side-routing
