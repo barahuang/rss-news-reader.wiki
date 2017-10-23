@@ -56,5 +56,7 @@ This project starts with competitor analysis, audience definition and user perso
 
 ![tab-hover](https://user-images.githubusercontent.com/26268868/31872880-55b583f2-b774-11e7-8500-e6ce18db0920.gif)
 
- 
+### Header Animation
+![header animation](https://user-images.githubusercontent.com/26268868/31872985-209ee87e-b775-11e7-813e-02df87a970a2.gif)
+
 
