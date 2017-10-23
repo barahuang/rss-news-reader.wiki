@@ -42,9 +42,19 @@ This project starts with competitor analysis, audience definition and user perso
 ### Card
 1. - Problem: Some articles don't have any images. So when using article's image as card's background, the background of the card could be blank. 
    - Solution: Create a color palette with some Add a random color overlay layer on the top of the image. The page looks good even there's no image presented. 
+
 ![card implementation](https://user-images.githubusercontent.com/26268868/31872453-06065fc8-b771-11e7-9f70-518371369e5e.jpg)
 
-2. -Problem: Article's information such as title and tags are inside of a card, it covers the article's image. So Users don't have a chance to see the picture before they read the article.
-   -Solution: Use hover effect. When users hover over the card, they will see the image of this article. If the article doesn't have an image, a grey block will show up. 
+2. - Problem: Article's information such as title and tags are inside of a card, it covers the article's image. So Users don't have a chance to see the picture before they read the article.
+   - Solution: Use hover effect. When users hover over the card, they will see the image of this article. If the article doesn't have an image, a grey block will show up. 
+
 ![card animation](https://user-images.githubusercontent.com/26268868/31872741-31ffd300-b773-11e7-9204-c38724fca677.gif)
+
+### Tags
+1. - Problem: Some article has lots of tags. If display all of them on the card, it would create a messy reading experience. 
+   - Solution: Only allow 10 tags to be displayed on a card. Therefore users have a chance to know what this article is about based on those 10 tags. In the reading page, only one line of tags can be displayed. The rest of the tags will be shown by a hover effect.
+
+![tab-hover](https://user-images.githubusercontent.com/26268868/31872880-55b583f2-b774-11e7-8500-e6ce18db0920.gif)
+
+ 
 
