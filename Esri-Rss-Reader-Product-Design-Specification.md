@@ -92,7 +92,7 @@ An empty state page will show up when a user has never bookmarked a page.
 ![header animation](https://user-images.githubusercontent.com/26268868/31872985-209ee87e-b775-11e7-813e-02df87a970a2.gif)
 
 #### Bookmark Animation
-
+![book mark animation](https://user-images.githubusercontent.com/26268868/31875639-e2e5ce12-b783-11e7-9495-3339fc2b47ff.gif)
 
 ## Feature Implementation
 ### Local Storage
