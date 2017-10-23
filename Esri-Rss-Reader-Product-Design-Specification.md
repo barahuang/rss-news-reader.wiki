@@ -36,6 +36,14 @@ This project starts with competitor analysis, audience definition and user perso
 
 ![wireframe-02](https://user-images.githubusercontent.com/26268868/31871533-e8d22196-b769-11e7-9b20-bd33dd3ff752.png)
 
+### MockUps
+![scnsbrowser](https://user-images.githubusercontent.com/26268868/31874158-a2de6272-b77c-11e7-8221-4a172fee1111.jpg)
+![scrdbrowser](https://user-images.githubusercontent.com/26268868/31874160-a356ee9a-b77c-11e7-9a1d-611e374478d9.jpg)
+![scnspad](https://user-images.githubusercontent.com/26268868/31874164-a8489548-b77c-11e7-8fbe-4f945185fa6c.jpg)
+![scrdpad](https://user-images.githubusercontent.com/26268868/31874165-a8dad9c6-b77c-11e7-8e27-16e8a6d1efe2.jpg)
+![scnsphone](https://user-images.githubusercontent.com/26268868/31874171-acc0903a-b77c-11e7-9d8a-bf47dd6f13bd.jpg)
+![scrdphone](https://user-images.githubusercontent.com/26268868/31874172-ad037684-b77c-11e7-8542-37b7a52401c8.jpg)
+
 -------
 
 ## Product Implementation
@@ -67,14 +75,24 @@ This project starts with competitor analysis, audience definition and user perso
   2. `favoriteList` to save a user's bookmarked feeds.
 
 - Favorite
-  1. When user click on bookmark, the current feed will be prepended to `favoriteList`. 
-  2. When user click on bookmark again, the current feed will be removed from `favoriteList`.
+  1. When a user clicks on the bookmark, the current feed will be prepended to `favoriteList`. 
+  2. When a user clicks on bookmark again, the current feed will be removed from `favoriteList`.
 
 - Get News Updates
   1. When the user first loads the app, all the fetched feeds would be added to `previousList`.
   2. When the user loads the app again, compare the newly fetched feeds with `previousList`. The new feeds, if any, would be prepended to `previousList`.
 
 ## Empty State
+An empty state page will show up when a user has never bookmarked a page.
 
+## Responsive Design
+5 major breakpoints are used to make the app responsive.
 
+| Device | Break Point|
+|---------|------------|
+| Phone |max-width: 414px|
+| Tablets (Portrait) | (max-width: 768px) and (min-width: 415px) |
+| Tablets (Landscape) / Desktop| (max-width: 1024px) and (min-width: 769px)  |
+| Desktop HD | (max-width: 1440px) and (min-width: 1025px) |
+| Desktop Super HD (4k/5k) | (min-width: 1441px)|
 
