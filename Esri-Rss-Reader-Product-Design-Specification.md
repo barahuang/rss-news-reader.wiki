@@ -51,12 +51,29 @@ This project starts with competitor analysis, audience definition and user perso
 ![card animation](https://user-images.githubusercontent.com/26268868/31872741-31ffd300-b773-11e7-9204-c38724fca677.gif)
 
 ### Tags
-1. - Problem: Some article has lots of tags. If display all of them on the card, it would create a messy reading experience. 
-   - Solution: Only allow 10 tags to be displayed on a card. Therefore users have a chance to know what this article is about based on those 10 tags. In the reading page, only one line of tags can be displayed. The rest of the tags will be shown by a hover effect.
+
+- Problem: Some article has lots of tags. If display all of them on the card, it would create a messy reading experience. 
+- Solution: Only allow 10 tags to be displayed on a card. Therefore users have a chance to know what this article is about based on those 10 tags. In the reading page, only one line of tags can be displayed. The rest of the tags will be shown by a hover effect.
 
 ![tab-hover](https://user-images.githubusercontent.com/26268868/31872880-55b583f2-b774-11e7-8500-e6ce18db0920.gif)
 
 ### Header Animation
 ![header animation](https://user-images.githubusercontent.com/26268868/31872985-209ee87e-b775-11e7-813e-02df87a970a2.gif)
+
+## Local Storage
+- Created two storages 
+  1. `previousList` to save all the feeds that have been fetched.
+  2. `favoriteList` to save a user's bookmarked feeds.
+
+- Favorite
+  1. When user click on bookmark, the current feed will be prepended to `favoriteList`. 
+  2. When user click on bookmark again, the current feed will be removed from `favoriteList`.
+
+- Get News Updates
+  1. When the user first loads the app, all the fetched feeds would be added to `previousList`.
+  2. When the user loads the app again, compare the newly fetched feeds with `previousList`. The new feeds, if any, would be prepended to `previousList`.
+
+## Empty State
+
 
 
